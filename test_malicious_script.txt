@@ -1,0 +1,10 @@
+John Smith
+Email: john@example.com
+
+Experience:
+- Developer at Tech Corp
+
+<script>alert('XSS')</script>
+
+Skills:
+- JavaScript

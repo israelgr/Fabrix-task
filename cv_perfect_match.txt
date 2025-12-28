@@ -1,0 +1,48 @@
+DAVID CHEN
+Senior Backend Developer
+Email: david.chen@email.com | Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/davidchen | GitHub: github.com/dchen
+
+PROFESSIONAL SUMMARY
+Experienced backend developer with 7+ years specializing in Node.js and TypeScript, building scalable microservices architectures for high-traffic applications. Proven track record of designing RESTful APIs serving millions of requests daily and optimizing database performance across SQL and NoSQL systems.
+
+TECHNICAL SKILLS
+Languages: TypeScript (Expert), JavaScript (Expert), Python, Go
+Backend: Node.js (7 years), Express.js, NestJS, Fastify
+Databases: PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch
+APIs: REST API Design, GraphQL, gRPC, OpenAPI/Swagger
+DevOps: Docker, Kubernetes, AWS (ECS, EKS, Lambda), Terraform
+Tools: Git, Jenkins, GitHub Actions, Datadog, New Relic
+
+PROFESSIONAL EXPERIENCE
+
+Senior Backend Developer | TechScale Inc. | 2021 - Present
+- Architected and led development of microservices platform handling 50M+ daily API requests using Node.js and TypeScript
+- Designed RESTful APIs following OpenAPI specifications, reducing integration time for partner teams by 40%
+- Optimized PostgreSQL queries and implemented Redis caching, improving response times by 65%
+- Deployed containerized services on Kubernetes clusters, achieving 99.99% uptime
+- Mentored team of 4 junior developers on TypeScript best practices and clean code principles
+
+Backend Developer | DataFlow Systems | 2018 - 2021
+- Built real-time data processing pipeline using Node.js, handling 10K events/second
+- Developed REST APIs for customer-facing applications serving 2M+ users
+- Migrated legacy MongoDB collections to PostgreSQL, improving query performance by 3x
+- Implemented Docker containerization for all services, streamlining deployment process
+- Created comprehensive API documentation and integration guides
+
+Software Engineer | StartupXYZ | 2016 - 2018
+- Developed Node.js backend services for e-commerce platform
+- Built TypeScript SDK for third-party integrations
+- Designed and implemented MySQL database schemas for order management system
+- Deployed applications using Docker and AWS ECS
+
+EDUCATION
+B.S. Computer Science | University of California, Berkeley | 2016
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect - Associate
+- Kubernetes Application Developer (CKAD)
+
+NOTABLE PROJECTS
+- Open-source Node.js rate limiter library (2.5K GitHub stars)
+- Contributed to Express.js middleware ecosystem

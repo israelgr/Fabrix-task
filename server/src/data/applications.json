@@ -1,0 +1,72 @@
+[
+  {
+    "id": "10b681a1-66b8-44c6-bc7f-2db9a5239a4b",
+    "jobId": "job-001",
+    "email": "test@example.com",
+    "cvContent": "John Doe\nSenior Software Engineer\n\nEXPERIENCE\n-----------\nSenior Backend Developer at TechCorp (2019-Present)\n- Led development of high-performance Node.js microservices\n- Implemented REST APIs serving 1M+ requests daily\n- Optimized PostgreSQL queries reducing latency by 40%\n- Managed Kubernetes deployments on AWS\n\nBackend Developer at StartupXYZ (2016-2019)\n- Built scalable APIs using Node.js and TypeScript\n- Designed and implemented database schemas\n- Worked with Docker containers\n\nSKILLS\n------\n- Languages: TypeScript, JavaScript, Python, SQL\n- Frameworks: Node.js, Express, NestJS\n- Databases: PostgreSQL, MongoDB, Redis\n- DevOps: Docker, Kubernetes, AWS, Terraform\n- Tools: Git, CI/CD pipelines\n\nEDUCATION\n---------\nB.S. Computer Science, University of Technology (2016)\n",
+    "cvFileName": "test-cv.txt",
+    "recommendation": {
+      "status": "RECOMMENDED",
+      "explanation": "The candidate has over 7 years of experience with Node.js, strong TypeScript skills, and extensive experience designing REST APIs. They demonstrate solid knowledge of both SQL (PostgreSQL) and NoSQL (MongoDB) databases, as well as hands-on experience with Docker and Kubernetes. Overall, their background aligns very well with the job requirements for a Senior Backend Developer.",
+      "analyzedAt": "2025-12-28T15:40:08.285Z"
+    },
+    "createdAt": "2025-12-28T15:40:05.158Z",
+    "updatedAt": "2025-12-28T15:40:08.285Z"
+  },
+  {
+    "id": "08638acb-01c2-40c5-9066-704edb138400",
+    "jobId": "job-001",
+    "email": "hartk90@gmail.com",
+    "cvContent": "DAVID CHEN\nSenior Backend Developer\nEmail: david.chen@email.com | Phone: (555) 123-4567\nLinkedIn: linkedin.com/in/davidchen | GitHub: github.com/dchen\n\nPROFESSIONAL SUMMARY\nExperienced backend developer with 7+ years specializing in Node.js and TypeScript, building scalable microservices architectures for high-traffic applications. Proven track record of designing RESTful APIs serving millions of requests daily and optimizing database performance across SQL and NoSQL systems.\n\nTECHNICAL SKILLS\nLanguages: TypeScript (Expert), JavaScript (Expert), Python, Go\nBackend: Node.js (7 years), Express.js, NestJS, Fastify\nDatabases: PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch\nAPIs: REST API Design, GraphQL, gRPC, OpenAPI/Swagger\nDevOps: Docker, Kubernetes, AWS (ECS, EKS, Lambda), Terraform\nTools: Git, Jenkins, GitHub Actions, Datadog, New Relic\n\nPROFESSIONAL EXPERIENCE\n\nSenior Backend Developer | TechScale Inc. | 2021 - Present\n- Architected and led development of microservices platform handling 50M+ daily API requests using Node.js and TypeScript\n- Designed RESTful APIs following OpenAPI specifications, reducing integration time for partner teams by 40%\n- Optimized PostgreSQL queries and implemented Redis caching, improving response times by 65%\n- Deployed containerized services on Kubernetes clusters, achieving 99.99% uptime\n- Mentored team of 4 junior developers on TypeScript best practices and clean code principles\n\nBackend Developer | DataFlow Systems | 2018 - 2021\n- Built real-time data processing pipeline using Node.js, handling 10K events/second\n- Developed REST APIs for customer-facing applications serving 2M+ users\n- Migrated legacy MongoDB collections to PostgreSQL, improving query performance by 3x\n- Implemented Docker containerization for all services, streamlining deployment process\n- Created comprehensive API documentation and integration guides\n\nSoftware Engineer | StartupXYZ | 2016 - 2018\n- Developed Node.js backend services for e-commerce platform\n- Built TypeScript SDK for third-party integrations\n- Designed and implemented MySQL database schemas for order management system\n- Deployed applications using Docker and AWS ECS\n\nEDUCATION\nB.S. Computer Science | University of California, Berkeley | 2016\n\nCERTIFICATIONS\n- AWS Certified Solutions Architect - Associate\n- Kubernetes Application Developer (CKAD)\n\nNOTABLE PROJECTS\n- Open-source Node.js rate limiter library (2.5K GitHub stars)\n- Contributed to Express.js middleware ecosystem\n",
+    "cvFileName": "cv_perfect_match.txt",
+    "recommendation": {
+      "status": "RECOMMENDED",
+      "explanation": "The candidate has over 7 years of experience with Node.js and strong TypeScript skills, meeting and exceeding the requirement of 5+ years. They have extensive experience designing RESTful APIs, optimizing SQL and NoSQL databases, and are proficient with Docker and Kubernetes. Their background in building scalable microservices and leading teams aligns well with the senior backend developer role.",
+      "analyzedAt": "2025-12-28T15:54:44.801Z"
+    },
+    "createdAt": "2025-12-28T15:54:41.737Z",
+    "updatedAt": "2025-12-28T15:54:44.801Z"
+  },
+  {
+    "id": "034aa343-f958-4414-91b4-0a64110dee17",
+    "jobId": "job-001",
+    "email": "hartk90@gmail.com",
+    "cvContent": "ALEX MARTINEZ\nJunior Developer\nEmail: alex.m@email.com | Phone: (555) 987-6543\n\nABOUT ME\nRecent graduate looking to start my career in software development. I am eager to learn and grow as a developer. I have some experience with web development from my coursework and personal projects.\n\nSKILLS\n- HTML, CSS, JavaScript (basics)\n- Some Python from university courses\n- Familiar with Git\n- Microsoft Office Suite\n- Basic SQL knowledge\n\nEXPERIENCE\n\nIntern | Local Web Agency | Summer 2024 (3 months)\n- Assisted senior developers with updating website content\n- Fixed minor CSS bugs on client websites\n- Learned basics of version control with Git\n- Attended team meetings and took notes\n\nPart-time IT Support | University Help Desk | 2023 - 2024\n- Helped students with computer issues\n- Reset passwords and troubleshoot software problems\n- Documented common issues in knowledge base\n\nEDUCATION\nB.A. Information Systems | State University | 2024\n- GPA: 3.2\n- Relevant coursework: Intro to Programming, Database Fundamentals, Web Development Basics\n\nPROJECTS\n\nPersonal Portfolio Website\n- Built a simple portfolio using HTML and CSS\n- Added some JavaScript for a contact form\n\nUniversity Course Project\n- Created a basic Python script to organize files\n- Worked in a team of 4 students\n\nINTERESTS\n- Learning new programming languages\n- Video games\n- Photography\n\nREFERENCES\nAvailable upon request\n",
+    "cvFileName": "cv_not_qualified.txt",
+    "recommendation": {
+      "status": "NOT_RECOMMENDED",
+      "explanation": "The candidate is a recent graduate with junior-level experience and lacks the required 5+ years of Node.js experience. They have only basic JavaScript skills and no demonstrated expertise in TypeScript, REST API design, or familiarity with Docker and Kubernetes, which are essential for the Senior Backend Developer role.",
+      "analyzedAt": "2025-12-28T15:55:04.349Z"
+    },
+    "createdAt": "2025-12-28T15:55:01.943Z",
+    "updatedAt": "2025-12-28T15:55:04.349Z"
+  },
+  {
+    "id": "7e916845-87fe-4252-87f7-ede6e9213c37",
+    "jobId": "job-002",
+    "email": "hartk90@gmail.com",
+    "cvContent": "DAVID CHEN\nSenior Backend Developer\nEmail: david.chen@email.com | Phone: (555) 123-4567\nLinkedIn: linkedin.com/in/davidchen | GitHub: github.com/dchen\n\nPROFESSIONAL SUMMARY\nExperienced backend developer with 7+ years specializing in Node.js and TypeScript, building scalable microservices architectures for high-traffic applications. Proven track record of designing RESTful APIs serving millions of requests daily and optimizing database performance across SQL and NoSQL systems.\n\nTECHNICAL SKILLS\nLanguages: TypeScript (Expert), JavaScript (Expert), Python, Go\nBackend: Node.js (7 years), Express.js, NestJS, Fastify\nDatabases: PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch\nAPIs: REST API Design, GraphQL, gRPC, OpenAPI/Swagger\nDevOps: Docker, Kubernetes, AWS (ECS, EKS, Lambda), Terraform\nTools: Git, Jenkins, GitHub Actions, Datadog, New Relic\n\nPROFESSIONAL EXPERIENCE\n\nSenior Backend Developer | TechScale Inc. | 2021 - Present\n- Architected and led development of microservices platform handling 50M+ daily API requests using Node.js and TypeScript\n- Designed RESTful APIs following OpenAPI specifications, reducing integration time for partner teams by 40%\n- Optimized PostgreSQL queries and implemented Redis caching, improving response times by 65%\n- Deployed containerized services on Kubernetes clusters, achieving 99.99% uptime\n- Mentored team of 4 junior developers on TypeScript best practices and clean code principles\n\nBackend Developer | DataFlow Systems | 2018 - 2021\n- Built real-time data processing pipeline using Node.js, handling 10K events/second\n- Developed REST APIs for customer-facing applications serving 2M+ users\n- Migrated legacy MongoDB collections to PostgreSQL, improving query performance by 3x\n- Implemented Docker containerization for all services, streamlining deployment process\n- Created comprehensive API documentation and integration guides\n\nSoftware Engineer | StartupXYZ | 2016 - 2018\n- Developed Node.js backend services for e-commerce platform\n- Built TypeScript SDK for third-party integrations\n- Designed and implemented MySQL database schemas for order management system\n- Deployed applications using Docker and AWS ECS\n\nEDUCATION\nB.S. Computer Science | University of California, Berkeley | 2016\n\nCERTIFICATIONS\n- AWS Certified Solutions Architect - Associate\n- Kubernetes Application Developer (CKAD)\n\nNOTABLE PROJECTS\n- Open-source Node.js rate limiter library (2.5K GitHub stars)\n- Contributed to Express.js middleware ecosystem\n",
+    "cvFileName": "cv_perfect_match.txt",
+    "recommendation": {
+      "status": "NOT_RECOMMENDED",
+      "explanation": "The candidate has strong backend development experience with Node.js and related technologies, exceeding the required 3+ years. However, there is no evidence of proficiency in frontend frameworks like React or Vue.js, which is a key requirement for this full-stack engineer role. Additionally, while the candidate shows familiarity with CI/CD tools, the lack of frontend skills and full-stack experience makes them a less suitable fit.",
+      "analyzedAt": "2025-12-28T15:55:41.337Z"
+    },
+    "createdAt": "2025-12-28T15:55:39.051Z",
+    "updatedAt": "2025-12-28T15:55:41.337Z"
+  },
+  {
+    "id": "7280f68b-38db-4cd3-8685-e7f9e1344f5b",
+    "jobId": "job-003",
+    "email": "hartk90@gmail.com",
+    "cvContent": "ALEX MARTINEZ\nJunior Developer\nEmail: alex.m@email.com | Phone: (555) 987-6543\n\nABOUT ME\nRecent graduate looking to start my career in software development. I am eager to learn and grow as a developer. I have some experience with web development from my coursework and personal projects.\n\nSKILLS\n- HTML, CSS, JavaScript (basics)\n- Some Python from university courses\n- Familiar with Git\n- Microsoft Office Suite\n- Basic SQL knowledge\n\nEXPERIENCE\n\nIntern | Local Web Agency | Summer 2024 (3 months)\n- Assisted senior developers with updating website content\n- Fixed minor CSS bugs on client websites\n- Learned basics of version control with Git\n- Attended team meetings and took notes\n\nPart-time IT Support | University Help Desk | 2023 - 2024\n- Helped students with computer issues\n- Reset passwords and troubleshoot software problems\n- Documented common issues in knowledge base\n\nEDUCATION\nB.A. Information Systems | State University | 2024\n- GPA: 3.2\n- Relevant coursework: Intro to Programming, Database Fundamentals, Web Development Basics\n\nPROJECTS\n\nPersonal Portfolio Website\n- Built a simple portfolio using HTML and CSS\n- Added some JavaScript for a contact form\n\nUniversity Course Project\n- Created a basic Python script to organize files\n- Worked in a team of 4 students\n\nINTERESTS\n- Learning new programming languages\n- Video games\n- Photography\n\nREFERENCES\nAvailable upon request\n",
+    "cvFileName": "cv_not_qualified.txt",
+    "recommendation": {
+      "status": "NOT_RECOMMENDED",
+      "explanation": "The candidate is a recent graduate with limited experience primarily in web development and IT support, lacking the required 3+ years of DevOps experience. There is no evidence of skills or experience with AWS/GCP, Terraform/CloudFormation, Kubernetes, Docker, or strong Linux knowledge, which are critical for this DevOps Engineer role.",
+      "analyzedAt": "2025-12-28T15:56:13.818Z"
+    },
+    "createdAt": "2025-12-28T15:56:12.010Z",
+    "updatedAt": "2025-12-28T15:56:13.818Z"
+  }
+]

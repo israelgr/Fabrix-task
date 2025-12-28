@@ -1,0 +1,7 @@
+Alice Brown
+Email: alice@example.com
+
+Resume file: ../../../etc/passwd
+
+Skills:
+- Linux Administration

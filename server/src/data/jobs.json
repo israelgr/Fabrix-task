@@ -1,0 +1,47 @@
+[
+  {
+    "id": "job-001",
+    "title": "Senior Backend Developer",
+    "description": "We are looking for an experienced backend developer to join our team and help build scalable microservices architecture. You will work on high-performance APIs, optimize database queries, and collaborate with cross-functional teams to deliver robust solutions.",
+    "requirements": [
+      "5+ years of experience with Node.js",
+      "Strong TypeScript skills",
+      "Experience with REST API design",
+      "Knowledge of SQL and NoSQL databases",
+      "Familiarity with Docker and Kubernetes"
+    ],
+    "location": "San Francisco, CA",
+    "department": "Engineering",
+    "createdAt": "2025-12-28T15:39:04.027Z"
+  },
+  {
+    "id": "job-002",
+    "title": "Full-Stack Engineer",
+    "description": "Join our product team to build innovative web applications from concept to deployment. You will be responsible for both frontend and backend development, working closely with designers and product managers.",
+    "requirements": [
+      "3+ years of full-stack development experience",
+      "Proficiency in React or Vue.js",
+      "Backend experience with Node.js or Python",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving skills"
+    ],
+    "location": "Remote",
+    "department": "Product",
+    "createdAt": "2025-12-28T15:39:04.028Z"
+  },
+  {
+    "id": "job-003",
+    "title": "DevOps Engineer",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will work on automation, monitoring, and ensuring high availability of our services.",
+    "requirements": [
+      "3+ years of DevOps experience",
+      "Experience with AWS or GCP",
+      "Strong knowledge of Linux systems",
+      "Experience with Terraform or CloudFormation",
+      "Kubernetes and Docker expertise"
+    ],
+    "location": "New York, NY",
+    "department": "Infrastructure",
+    "createdAt": "2025-12-28T15:39:04.028Z"
+  }
+]

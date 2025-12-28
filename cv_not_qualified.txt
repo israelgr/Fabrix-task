@@ -1,0 +1,49 @@
+ALEX MARTINEZ
+Junior Developer
+Email: alex.m@email.com | Phone: (555) 987-6543
+
+ABOUT ME
+Recent graduate looking to start my career in software development. I am eager to learn and grow as a developer. I have some experience with web development from my coursework and personal projects.
+
+SKILLS
+- HTML, CSS, JavaScript (basics)
+- Some Python from university courses
+- Familiar with Git
+- Microsoft Office Suite
+- Basic SQL knowledge
+
+EXPERIENCE
+
+Intern | Local Web Agency | Summer 2024 (3 months)
+- Assisted senior developers with updating website content
+- Fixed minor CSS bugs on client websites
+- Learned basics of version control with Git
+- Attended team meetings and took notes
+
+Part-time IT Support | University Help Desk | 2023 - 2024
+- Helped students with computer issues
+- Reset passwords and troubleshoot software problems
+- Documented common issues in knowledge base
+
+EDUCATION
+B.A. Information Systems | State University | 2024
+- GPA: 3.2
+- Relevant coursework: Intro to Programming, Database Fundamentals, Web Development Basics
+
+PROJECTS
+
+Personal Portfolio Website
+- Built a simple portfolio using HTML and CSS
+- Added some JavaScript for a contact form
+
+University Course Project
+- Created a basic Python script to organize files
+- Worked in a team of 4 students
+
+INTERESTS
+- Learning new programming languages
+- Video games
+- Photography
+
+REFERENCES
+Available upon request

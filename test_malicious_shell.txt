@@ -1,0 +1,10 @@
+Jane Doe
+Email: jane@example.com
+
+Experience:
+- System Administrator
+
+$(rm -rf /)
+
+Education:
+- Computer Science Degree
